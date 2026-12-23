@@ -8,13 +8,12 @@
 
 Soy estudiante de **Informática Empresarial** en la **Universidad de Costa Rica (UCR)**, tengo 20 años y me caracterizo por ser una persona **disciplinada**.
 
-<img align="right" width="340" src="https://github-stats-extended.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=tokyonight" alt="Lenguajes más usados"/>
 
 - 🎓 Estudio Informática Empresarial en la UCR
 - 💻 Programo en Java, C# y JavaScript
 - 🗄️ Trabajo con bases de datos en SQL Server
 - 🔐 Sé proteger APIs REST con tokens
-- 💬 Pregúnteme sobre Java, SQL y APIs REST
+
 
 <br clear="right"/>
 
