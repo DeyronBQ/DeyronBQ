@@ -1,6 +1,6 @@
 <div align="center">
 
-[🇨🇷 Español](https://github.com/TU_USUARIO) | **🇺🇸 English**
+[🇨🇷 Español](https://github.com/DeyronBQ) | **🇺🇸 English**
 
 </div>
 
