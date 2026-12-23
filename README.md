@@ -1,6 +1,6 @@
 <div align="center">
 
-**🇨🇷 Español** | [🇺🇸 English](https://github.com/TU_USUARIO/TU_USUARIO/blob/main/README.en.md)
+**🇨🇷 Español** | [🇺🇸 English](https://github.com/DeyronBQ/DeyronBQ/blob/main/README.en.md)
 
 </div>
 
