@@ -1,5 +1,11 @@
 <div align="center">
 
+**🇨🇷 Español** | [🇺🇸 English](https://github.com/TU_USUARIO/TU_USUARIO/blob/main/README.en.md)
+
+</div>
+
+<div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,100:00509E&height=200&section=header&text=TU%20NOMBRE&fontSize=50&fontColor=ffffff&desc=Inform%C3%A1tica%20Empresarial%20%7C%20UCR&descSize=18&descAlignY=60" width="100%" alt="Encabezado"/>
 
 </div>
@@ -13,7 +19,7 @@ Soy estudiante de **Informática Empresarial** en la **Universidad de Costa Rica
 - 💻 Programo en Java, C# y JavaScript
 - 🗄️ Trabajo con bases de datos en SQL Server
 - 🔐 Sé proteger APIs REST con tokens
-
+- 💬 Pregúnteme sobre Java, SQL y APIs REST
 
 <br clear="right"/>
 
